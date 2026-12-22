@@ -88,3 +88,11 @@ Button {
     border-color: green;
     background: #e5f3e9;
 }
+
+.background {
+  background-color: #0d1c48;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
