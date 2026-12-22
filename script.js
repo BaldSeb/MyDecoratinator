@@ -36,8 +36,6 @@ let giftCount = 0;
 let placing = false;
 
 function showGift(gift) {
-    const age = Date.now() - gift.createdAt;
-    const isRecent = gift.createdAt && age >= 0 && age < 60 * 60 * 1000;
     const image = document.createElement("img");
     image.src = gift.picture;
     image.className = "gift";
@@ -99,8 +97,7 @@ form.addEventListener("submit", function (event) {
         message: messageInput.value.trim(),
         picture: picture,
         x: tapX,
-        y: tapY,
-        createdAt: firebase.database.ServerValue.TIMESTAMP
+        y: tapY
     });
  
     messageInput.value = "";
